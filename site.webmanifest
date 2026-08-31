@@ -4,8 +4,8 @@
   "description": "Minecraft Java Edition Launcher for Android Mobile",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0d0a24",
-  "theme_color": "#0d0a24",
+  "background_color": "#070512",
+  "theme_color": "#070512",
   "orientation": "portrait-primary",
   "icons": [
     {
